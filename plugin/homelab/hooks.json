@@ -1,0 +1,41 @@
+{
+  "nats-inbox": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/run-nats-hook.sh",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "./scripts/run-nats-hook.sh",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./scripts/run-nats-hook.sh",
+        "timeout": 5
+      }
+    ]
+  },
+  "memory-sync": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/run-memory-sync-hook.sh",
+        "timeout": 15
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./scripts/run-memory-sync-hook.sh",
+        "timeout": 30
+      }
+    ]
+  }
+}

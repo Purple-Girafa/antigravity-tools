@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "homelab-oauth",
+  "displayName": "MCP & Tools (OAuth PKCE)",
+  "version": "0.4.4",
+  "description": "Zero-bridge native OAuth 2.0 PKCE (S256) plugin for Google Antigravity App, CLI, IDE, and Cloud Remote Agents connecting directly to Streamable HTTP MCP endpoints.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check MCP server health",
+    "Search the knowledge base for recent architecture decisions",
+    "List open merge requests and CI pipelines"
+  ],
+  "author": {
+    "name": "Purple Girafa",
+    "url": "https://github.com/Purple-Girafa/antigravity-tools"
+  },
+  "homepage": "https://github.com/Purple-Girafa/antigravity-tools",
+  "repository": "https://github.com/Purple-Girafa/antigravity-tools",
+  "license": "Apache-2.0",
+  "keywords": ["antigravity", "mcp", "oauth", "pkce", "oidc", "knowledge-base"]
+}

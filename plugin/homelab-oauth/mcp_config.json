@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "homelab-mcp": {
+      "url": "https://mcp.example.com/mcp",
+      "oauth": {
+        "clientId": "homelab-mcp-antigravity"
+      }
+    },
+    "kb-mcp": {
+      "url": "https://kb-mcp.example.com/mcp",
+      "oauth": {
+        "clientId": "kb-mcp-antigravity"
+      }
+    }
+  }
+}

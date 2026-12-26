@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "homelab",
+  "displayName": "MCP & Tools Bridge",
+  "version": "0.4.4",
+  "description": "Token-renewing OIDC stdio MCP bridges, MemPalace stdio launcher, shared NATS hub client and hooks, and memory sync hooks for Google Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check MCP server health and verify my bridge and NATS connections",
+    "Search the knowledge base for architecture docs",
+    "Check open merge requests and CI pipelines"
+  ],
+  "author": {
+    "name": "Purple Girafa",
+    "url": "https://github.com/Purple-Girafa/antigravity-tools"
+  },
+  "homepage": "https://github.com/Purple-Girafa/antigravity-tools",
+  "repository": "https://github.com/Purple-Girafa/antigravity-tools",
+  "license": "Apache-2.0",
+  "keywords": ["antigravity", "mcp", "oidc", "nats", "knowledge-base"]
+}

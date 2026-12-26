@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "homelab-mcp": {
+      "command": "./scripts/run-homelab-mcp.sh"
+    },
+    "kb-mcp": {
+      "command": "./scripts/run-kb-mcp.sh"
+    },
+    "mempalace": {
+      "command": "./scripts/run-mempalace.sh"
+    },
+    "nats": {
+      "command": "./scripts/run-nats-mcp.sh",
+      "env": {
+        "NATS_SESSION_NAME": "antigravity"
+      }
+    }
+  }
+}
